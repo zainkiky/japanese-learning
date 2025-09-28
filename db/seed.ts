@@ -253,9 +253,14 @@ async function seed(demoUserId: string) {
 
 // Run seed if this file is executed directly
 if (require.main === module) {
-  const userId = process.argv[2];
-  
-  if (!userId) {
+  const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout,
+  });
+
+  rl.question("👉 Please input userId: ", (userId) => {
+    rl.close();
+    if (!userId) {
     console.error('❌ Error: Please provide a user ID as a command line argument');
     console.log('Usage: npm run db:seed <user-id>');
     process.exit(1);
@@ -270,6 +275,7 @@ if (require.main === module) {
       console.error('💥 Failed to seed database:', error);
       process.exit(1);
     });
+  });
 }
 
 export { seed };

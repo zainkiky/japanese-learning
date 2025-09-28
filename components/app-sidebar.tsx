@@ -39,28 +39,38 @@ const staticData = {
   navMain: [
     {
       title: "Dashboard",
-      url: "#",
+      url: "/dashboard",
       icon: IconDashboard,
     },
     {
-      title: "Lifecycle",
-      url: "#",
+      title: "Study Flashcards",
+      url: "/flashcards",
       icon: IconListDetails,
     },
     {
-      title: "Analytics",
-      url: "#",
-      icon: IconChartBar,
-    },
-    {
-      title: "Projects",
-      url: "#",
+      title: "Vocabulary",
+      url: "/vocabulary",
       icon: IconFolder,
     },
     {
-      title: "Team",
-      url: "#",
+      title: "Kanji",
+      url: "/kanji",
+      icon: IconFolder,
+    },
+    {
+      title: "Analytics",
+      url: "/analytics",
+      icon: IconChartBar,
+    },
+    {
+      title: "Study Sessions",
+      url: "/study-sessions",
       icon: IconUsers,
+    },
+    {
+      title: "Import/Export",
+      url: "/import-export",
+      icon: IconFileDescription,
     },
   ],
   navClouds: [

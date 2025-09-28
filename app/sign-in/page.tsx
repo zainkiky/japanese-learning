@@ -101,9 +101,7 @@ export default function SignInPage() {
                             onClick={async () => {
                                 await signIn.social({
                                     provider: "google",
-                                    options: {
-                                        callbackURL: "/dashboard" // Redirect to dashboard after successful login
-                                    }
+                                    callbackURL: "/dashboard" // Redirect to dashboard after successful login
                                 });
                             }}
                             disabled={isLoading}
